@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Car Modeling"
+  short_description: "Build measured cars from concept sheets in Blender."
+  default_prompt: "Use $blender-car-modeling to build or refine this car from my concept sheets, then compare and audit the exported GLB."
